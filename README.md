@@ -1,4 +1,4 @@
-# CSK Website Clone 🏏🦁
+# CSK Website Clone 
 
 **Chennai Super Kings — UI Assignment Clone**
 
@@ -8,17 +8,17 @@ A front-end web clone of the Chennai Super Kings official website, built using *
 
 ## What this project does
 
-- ✅ Sticky navbar with logo center layout (exact CSK style)
-- ✅ Hero banner with auto-sliding and dot navigation
-- ✅ News section with card grid layout
-- ✅ CSK TV video thumbnails section
-- ✅ Photo gallery grid
-- ✅ Player carousel with prev/next slider
-- ✅ Partners logo wall
-- ✅ Separate login page with social buttons
-- ✅ Fully responsive (mobile, tablet, desktop)
-- ✅ Scroll reveal animations
-- ✅ Interactive toast notifications
+-  Sticky navbar with logo center layout (exact CSK style)
+-  Hero banner with auto-sliding and dot navigation
+-  News section with card grid layout
+-  CSK TV video thumbnails section
+-  Photo gallery grid
+-  Player carousel with prev/next slider
+-  Partners logo wall
+-  Separate login page with social buttons
+-  Fully responsive (mobile, tablet, desktop)
+-  Scroll reveal animations
+-  Interactive toast notifications
 
 ---
 
@@ -61,12 +61,12 @@ csk-clone/
 
 ---
 
-## How to Run
-
-1. Download/clone the repository
-2. Open `index.html` in any browser
-3. No server or build step needed!
 
 ---
 
 *Built as a UI Design Course Assignment — Mimicking Chennai Super Kings website layout.*
+About me
+
+This project is part of my journey in learning web development. Still improving every day 
+
+If you checked this out, thanks a lot Sir! By AV.SC.U4CSE25052
